@@ -63,7 +63,7 @@ Include conf.d/variables/custom.vars
 
 	</IfModule>
 
-	 # Browser caching
+	 # Browser caching Rules for task 4
       <IfModule mod_headers.c>
          <IfModule mod_expires.c>
 
